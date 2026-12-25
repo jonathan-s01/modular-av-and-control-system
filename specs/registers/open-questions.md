@@ -1,0 +1,23 @@
+# Open questions
+
+Smaller questions that do not stop the specs. Each has the default the specs assume. Answer any of them and it moves to the decision register.
+
+Q-001 Control bus speed. Default: 1 megabit per second RS-485, 8 data bits, no parity, 1 stop bit. Part 01.
+
+Q-002 Poll rate. Default: each block polled at least 200 times per second, so a touch is seen within 5 ms plus transit. Part 01.
+
+Q-003 Maximum blocks per column. Default: 16, as in CONCEPT.md. Part 01.
+
+Q-004 Heartbeat. Default: a block counts as stopped after 3 missed polls in a row. Switchboard has no value yet. Part 01.
+
+Q-005 Block address size. Default: 1 byte, with 0 for broadcast and 255 reserved. Part 01.
+
+Q-006 Block serial number. Default: 8 bytes, unique, set at manufacture. Part 01.
+
+Q-007 Control column connector between blocks. Default: RJ45 with a short bridge plug. The pogo-contact and USB-C-shaped alternatives stay as alternatives. Part 01.
+
+Q-008 Pinout of the eight RJ45 wires on the control bus. Default is in part 01. Needs a check against RS-485 and Ethernet-damage cases.
+
+Q-009 Should the control protocol keep MIDI 2.0 Property Exchange as an alternative? Default: no, CBOR only. Part 03.
+
+Q-010 Switchboard heartbeat interval and timeout. Default: from Q-002 and Q-004. Part 03.
