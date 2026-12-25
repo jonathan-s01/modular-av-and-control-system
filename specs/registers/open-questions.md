@@ -21,3 +21,15 @@ Q-008 Pinout of the eight RJ45 wires on the control bus. Default is in part 01. 
 Q-009 Should the control protocol keep MIDI 2.0 Property Exchange as an alternative? Default: no, CBOR only. Part 03.
 
 Q-010 Switchboard heartbeat interval and timeout. Default: from Q-002 and Q-004. Part 03.
+
+Q-011 Grid unit. Default: 25.4 mm (1 inch). CONCEPT.md allows 25 to 38 mm. Part 02.
+
+Q-012 Touch sensitivity and false-touch limits. Default: to be set from prototype tests. Part 02.
+
+Q-013 Channel display size. Default: 8 lines of 16 characters. Part 02.
+
+Q-014 Fader length options. Default: 60 mm and 100 mm. Part 02.
+
+Q-015 Latch or screw fastening between blocks and backplate. Default: screws. Part 02.
+
+Q-016 Inter-aggregator design for small systems versus large consoles. Default: raw Layer 2 frames as in CONCEPT.md. Part 03.

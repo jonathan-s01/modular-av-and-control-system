@@ -26,6 +26,8 @@ D-009 Three configuration methods. Settled. Node editor, plain-text file and wiz
 
 D-010 Licences. Settled. Documents CC BY-SA 4.0, software GPL-3.0-or-later, hardware CERN-OHL-S-2.0. Affects all parts.
 
+D-011 Date of first public disclosure. Settled 25 December 2026, by Jonathan. November 13, 2026. The October 23 date in older copies was never published. Affects CONCEPT.md (no change).
+
 ## Provisional (the specs assume these until Jonathan says otherwise)
 
 D-101 Specs live in specs/ in this repository, one file per part, plus these registers. Provisional, 25 December 2026.
