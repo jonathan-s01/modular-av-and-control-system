@@ -39,3 +39,5 @@ D-103 The existing Switchboard hardware protocol draft (sb-hardware) is the star
 D-201 Shared power rail between side-by-side modules. Waiting, raised 25 December 2026. Gigabit Ethernet uses all eight RJ45 wires, so the bridge plug has none spare. Options to decide later: separate power contacts beside the RJ45, a PoE-only design, or a different connector for power. Jonathan will decide after the whole system has been analyzed. Affects parts 06, 08, 10.
 
 More waiting items are collected in registers/open-questions.md and in the question batch sent to Jonathan, and move here when answered.
+
+D-104 Control block connector. Waiting, raised 25 December 2026. CONCEPT.md says RJ45 with Ethernet cables. The October design document called USB-C shaped connectors the decided design. Specs follow CONCEPT.md (RJ45) until Jonathan says otherwise. Affects part 01.

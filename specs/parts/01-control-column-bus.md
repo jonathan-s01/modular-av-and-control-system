@@ -94,6 +94,7 @@ Colour and indicators
 ## Open items
 
 - Q-001 to Q-008.
+- D-104: RJ45 or USB-C shaped connector. This file follows RJ45. See reports/reference-material-review.md.
 - D-201 does not affect this part, but the shared power rail may later move onto this connector's supply pins.
 
 ## Alternatives not chosen
