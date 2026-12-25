@@ -16,7 +16,7 @@ Q-006 Block serial number. Default: 8 bytes, unique, set at manufacture. Part 01
 
 Q-007 Control column connector between blocks. Default: RJ45 with a short bridge plug. The pogo-contact and USB-C-shaped alternatives stay as alternatives. Part 01.
 
-Q-008 Pinout of the eight RJ45 wires on the control bus. Default is in part 01. Needs a check against RS-485 and Ethernet-damage cases.
+Q-008 Pinout of the eight RJ45 wires on the control bus. Default is in part 01. Needs a check against RS-485 and Ethernet-damage cases. The prototype parts list (reports/control-prototype-parts.md) suggested a different pinout.
 
 Q-009 Should the control protocol keep MIDI 2.0 Property Exchange as an alternative? Default: no, CBOR only. Part 03.
 
@@ -33,3 +33,5 @@ Q-014 Fader length options. Default: 60 mm and 100 mm. Part 02.
 Q-015 Latch or screw fastening between blocks and backplate. Default: screws. Part 02.
 
 Q-016 Inter-aggregator design for small systems versus large consoles. Default: raw Layer 2 frames as in CONCEPT.md. Part 03.
+
+Q-017 Microcontroller in each block. Default for the bench prototype: Raspberry Pi Pico 2 with a separate touch sensor chip. The alternative is a chip with built-in touch sensing, such as an ESP32-S3, which costs more per block. Part 02.
