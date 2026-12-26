@@ -35,3 +35,17 @@ Q-015 Latch or screw fastening between blocks and backplate. Default: screws. Pa
 Q-016 Inter-aggregator design for small systems versus large consoles. Default: raw Layer 2 frames as in CONCEPT.md. Part 03.
 
 Q-017 Microcontroller in each block. Default for the bench prototype: Raspberry Pi Pico 2 with a separate touch sensor chip. The alternative is a chip with built-in touch sensing, such as an ESP32-S3, which costs more per block. Part 02.
+
+Q-018 Version numbering for the mapping file format. Default: a version number in the first line, whole numbers. Part 04.
+
+Q-019 Wireless link latency target. Default: under 10 ms at the 99th percentile. Part 05.
+
+Q-020 Reference switch chip. Default: KSZ9563 family, checked against the data sheet before use. Part 07.
+
+Q-021 Which modules use a microcontroller and which use embedded Linux. Default: microcontroller for relay, GPIO, simple I/O; Linux for hubs, USB host, media, video and processing modules. Part 07.
+
+Q-022 Core board connector between core and personality boards. Default: undecided, to follow prototyping. Part 07.
+
+Q-023 PTP accuracy target. Default: under 1 microsecond across 12 hops. Part 08.
+
+Q-024 Video intra-frame codec. Default: JPEG XS as the first candidate, an alternative is motion JPEG. Part 08.
