@@ -6,12 +6,13 @@ This folder holds the detailed specifications for every part of the Open Modular
 
 - parts/: one file per part of the system, numbered in build order.
 - registers/decisions.md: the decision register. Every settled choice, with a number, date, reason and the files it affects.
+- modules/: one sheet per catalogue module, made by tools/make_module_sheets.py.
 - registers/open-questions.md: smaller questions that do not block writing, each with the default the specs assume.
 - reports/: status reports, such as what the control software already does.
 
 ## The parts, in order
 
-Status words: planned, outline, draft, detailed. An outline has the requirements but not yet the numbers, interfaces and tests. A detailed part is ready to build from. On 26 December 2026 parts 01 to 04, 06 to 12 and 03a are detailed. Every other part is an outline and is being deepened.
+Status words: planned, outline, draft, detailed. An outline has the requirements but not yet the numbers, interfaces and tests. A detailed part is ready to build from. On 26 December 2026 every part file now has a detailed section, except that the 57 module sheets in modules/ are still outlines, and the specs/tools folder holds the script that makes them. Every other part is an outline and is being deepened.
 
 - 00 Conventions: planned reading rules, requirement wording, numbering, accessibility baseline. Status: draft.
 - 01 Control column bus: RS-485 polling, discovery cascade, connector, safety rule. Status: draft, with decisions waiting.
@@ -27,7 +28,7 @@ Status words: planned, outline, draft, detailed. An outline has the requirements
 - 10 Power. Status: detailed draft, with the rail waiting on D-201.
 - 11 Reliability. Status: detailed draft.
 - 12 Hubs and hub software. Status: detailed draft.
-- 13 Module catalogue, in groups. Status: outline.
+- 13 Module catalogue, in groups. Status: detailed draft, with 57 module sheets in modules/ that are outlines.
 - 14 Smart cables. Status: detailed draft.
 
 ## Rules for writing here
