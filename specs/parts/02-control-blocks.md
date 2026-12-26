@@ -88,3 +88,64 @@ Each catalogue entry will get its own control list, size, polling data and power
 ## Alternatives not chosen
 
 - None beyond those in CONCEPT.md section 6.
+
+# Detailed requirements (depth pass, 26 December 2026)
+
+Everything above stays. This section adds numbers, interfaces and tests. Values marked default may change with prototype results.
+
+## Dimensions (default grid unit 25.4 mm, Q-011)
+
+- 02-R50 Block face width and height shall be n times the grid unit minus 0.4 mm, so neighbours have a 0.4 mm total gap. A 1x1 block face is 25.0 mm square.
+- 02-R51 Block depth behind the face shall be 30 mm for knob, button and display blocks and 45 mm for motorised fader blocks. Depth is uniform within each of the two families.
+- 02-R52 Face plates shall be 2.0 mm aluminium or steel, with a permanent surface treatment that holds up to 100,000 button presses and 10,000 insert changes.
+- 02-R53 A fader block shall be 1 unit wide and 4 units tall by default, with 60 mm of travel. A long version 1 unit wide and 5 units tall shall have 100 mm of travel (Q-014).
+- 02-R54 Mounting screws shall be M3, with two per block into the backplate, in a pattern that is the same for every block, so any block fits any position.
+- 02-R55 Blocks shall be removable from the front with one hex key, without taking other blocks off, once the neighbouring bridge plugs are released.
+
+## Controls in detail
+
+- 02-R60 A knob block shall carry 4 knobs by default, each an optical or magnetic encoder with 24 detents per turn, an LED ring of 16 segments, and a capacitive touch ring on the cap.
+- 02-R61 A button block shall carry 4 buttons by default, each with 1.5 mm travel and 1.5 N actuation force at default. Button actuation shall be distinguishable by feel and by a click sound.
+- 02-R62 Every RGB button light shall be dimmable in 256 steps, and the host shall be able to set a global brightness so that lights never dazzle a low-vision user. The default is a medium level.
+- 02-R63 Motorised fader blocks shall hold position with no motor current when idle, reach any position in 200 ms at full travel, and shall stop within 5 ms of a touch (02-R32).
+- 02-R64 Faders shall report 12 bits of position. The host shall treat the lowest bit as noise.
+- 02-R65 A touch strip shall report position in 12 bits and up to two simultaneous touches.
+- 02-R66 A joystick block shall report two axes at 10 bits each with a centre dead zone adjustable by the host, and a push or a third axis where fitted.
+- 02-R67 A braille display block shall carry at least 8 cells of 8 dots, refresh in under 100 ms and have routing buttons above each cell. Cell pitch shall match the common 2.5 mm standard.
+- 02-R68 A channel display block shall show 8 lines of 16 characters of text, at least 5 mm tall, and shall have an adjustable contrast and backlight. Large text mode shall give 4 lines of 8 characters at 10 mm.
+
+## Touch in detail
+
+- 02-R70 A touch sensor shall have a defined baseline that the block recalibrates at power-up and every 10 seconds when idle.
+- 02-R71 A touch shall be reported only when the signal stays above threshold for at least 20 ms, and released after at least 30 ms below threshold, to avoid false triggers.
+- 02-R72 A block shall report a touch event within 10 ms of the debounce time passing and within the poll round of part 01.
+- 02-R73 A water drop, a sleeve or a fixed object resting on a control shall not cause a stuck touch. After 30 seconds of continuous touch the block shall recalibrate and report a fault with the control's name.
+- 02-R74 The host may set touch sensitivity per block in three levels. The default is middle.
+
+## Identification
+
+- 02-R80 Each block shall have a unique 8-byte serial set at manufacture and never changed.
+- 02-R81 Each block shall report a type code (part 03a-P02), hardware revision and firmware version in the discovery cascade.
+- 02-R82 An identify message shall flash the block's lights at 2 Hz in white for 5 seconds. The host shall also speak the block's position.
+
+## Power
+
+- 02-R90 A block shall draw no more than 150 mA at 12 V with all lights at default brightness and 400 mA with all lights and motors at maximum, except faders. A motorised fader block may draw up to 600 mA peak for no more than 200 ms.
+- 02-R91 A column of 16 default blocks shall therefore need under 3 A at 12 V. The aggregator shall be rated for 4 A.
+
+## Interfaces
+
+- Part 01: poll reply layout shall carry, per control, one change record of 4 bytes: control index, kind, value (2 bytes). Touch changes shall use a 2-byte record.
+- Part 03a: the descriptor carries the same control list, plus ranges (03a-P01).
+
+## Faults to detect and report
+
+- Touch sensor stuck, motor stalled, encoder missing pulses, LED open, display not responding, supply low, over-temperature above 70 degrees C. Each shall name the block position and control.
+
+## Tests
+
+- 100,000 press cycle test on buttons. 10,000 insert swap test. 200 ms fader move at all travel positions. Touch tested with bare finger, glove, and with a wet surface. Poll round time tested with 16 blocks.
+
+## Software still to build
+
+- Block type catalogue in the host, speaking inserts, descriptor ranges, display text limits.

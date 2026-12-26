@@ -11,11 +11,11 @@ This folder holds the detailed specifications for every part of the Open Modular
 
 ## The parts, in order
 
-Status words: planned, outline, draft, detailed. An outline has the requirements but not yet the numbers, interfaces and tests. A detailed part is ready to build from. On 26 December 2026 only part 01 and part 03a are detailed. Every other part is an outline and is being deepened.
+Status words: planned, outline, draft, detailed. An outline has the requirements but not yet the numbers, interfaces and tests. A detailed part is ready to build from. On 26 December 2026 parts 01, 02 and 03a are detailed. Every other part is an outline and is being deepened.
 
 - 00 Conventions: planned reading rules, requirement wording, numbering, accessibility baseline. Status: draft.
 - 01 Control column bus: RS-485 polling, discovery cascade, connector, safety rule. Status: draft, with decisions waiting.
-- 02 Control blocks: carriers, inserts, buttons, touch-to-identify, catalogue. Status: outline.
+- 02 Control blocks: carriers, inserts, buttons, touch-to-identify, catalogue. Status: detailed draft.
 - 03 Main controller and outputs. Status: outline.
 - 03a Host protocol wire format. Status: detailed draft.
 - 04 Mapping and configuration. Status: outline.
