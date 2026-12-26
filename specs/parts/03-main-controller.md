@@ -57,3 +57,60 @@ Safety
 ## Alternatives not chosen
 
 - MIDI 2.0 Property Exchange for the descriptor.
+
+# Detailed requirements (depth pass, 26 December 2026)
+
+The wire format is in part 03a. This section covers the controller itself.
+
+## Hardware (default)
+
+- 03-R40 The main controller shall have an Ethernet port (1 Gigabit), one USB-C device port for a computer (MIDI and HID), one USB-A host port, and one or more RJ45 control ports for columns. Wall-box controllers shall have one USB-C and one Ethernet port, and no more than two column ports.
+- 03-R41 It shall have an RGB status light and a speaker or buzzer for startup, pairing and fault tones. Tones shall be paired with speech from the host so that the sound is never the only signal.
+- 03-R42 It shall run from 12 V from the column port supply, or from USB-C power, or from power over Ethernet at 802.3af.
+- 03-R43 It shall have a recessed reset button that restores the last good configuration, and a second press held 10 seconds that restores factory settings. A spoken or visible prompt shall confirm before factory reset happens.
+- 03-R44 Firmware shall be signed. A bad update shall roll back.
+
+## Outputs in detail
+
+- 03-R50 USB MIDI: class-compliant, with up to 4 virtual cables (ports). Messages sent: note, control change, pitch bend with 14 bits for motorised faders, and system exclusive for device identity.
+- 03-R51 Mackie Control and HUI: the controller shall present itself as a Mackie Control unit and, optionally, an extender, with eight faders per column section, touch on every fader, and the scribble strip text from display blocks. Fader position shall use 14-bit pitch bend with touch sent as note on.
+- 03-R52 USB HID: keyboard (boot protocol and report protocol), mouse and joystick. Keyboard output shall support held keys, chords and macros of at most 64 key events. A joystick device shall have up to 8 axes and 64 buttons.
+- 03-R53 MIDI DIN: 31.25 kilobaud, 5-pin, with a through option on one port.
+- 03-R54 RS-232: baud rates from 1200 to 115200, 7 or 8 data bits, parity none, even, odd, 1 or 2 stop bits, with templated strings that insert a control value as text, number or hex.
+- 03-R55 Infrared: stored codes in a learned format, with carrier 36 to 40 kHz. A library of common codes shall be published.
+- 03-R56 SSH and Telnet: send a stored command and, optionally, read the answer into a variable. Keys and passwords shall be stored encrypted and never shown in text.
+- 03-R57 OSC over UDP and TCP. AES70 as controller or device. See part 09.
+- 03-R58 Matter, Home Assistant and Homebridge: through the hub bridge (12-R17), or directly on a standalone controller that has a radio.
+- 03-R59 Bluetooth LE and Thread: BLE MIDI on the standalone controller, and Thread only for non-real-time control.
+
+## Mapping runtime
+
+- 03-R60 The controller shall run the mapping of part 04 without a host. It shall run up to 256 mapped controls and 1024 mappings with under 5 ms from control event to output at 99th percentile (default).
+- 03-R61 The controller shall store at least 16 configurations and recall them by number, name or a control.
+- 03-R62 When a host such as Switchboard is connected, the host shall be master and the controller shall pass events to it. When the host leaves, the controller shall use its stored configuration and announce the change.
+- 03-R63 The controller shall keep a log of the last 500 events and faults, and shall allow an admin to read it by web page and by text file.
+
+## Control gateway and aggregators
+
+- 03-R70 An aggregator in a controller shall run the bus of part 01 for up to 4 columns when it has that many ports.
+- 03-R71 Aggregators linked by Layer 2 shall use an Ethernet type reserved for this project (to be assigned, Q-033), sending the same messages as the host link, in frames of at most 1500 bytes.
+- 03-R72 A Layer 2 ring shall use RSTP. A broken ring shall be reported by position as in part 01.
+- 03-R73 A control gateway module on the AV chain shall carry control frames on the control VLAN only, and shall not bridge them to other VLANs.
+
+## Security
+
+- 03-R80 The web page and every network service shall require pairing. The default is closed to the network until the person turns on network access (as Switchboard's wizard does).
+- 03-R81 Tokens shall be stored hashed in the controller where the controller verifies them, and shall be revocable by an admin.
+- 03-R82 A hardware device paired as operator shall not change configuration. Only an admin can.
+
+## Software still to build
+
+- USB serial transport, live block add and remove, the standalone controller and its outputs, Layer 2 aggregator frames, speaking faults.
+
+## Tests
+
+- Event-to-output latency on every output. Mackie compatibility with common DAWs. HID tests on Windows, macOS, Linux, iOS and Android. A pull-the-network test.
+
+## Open items
+
+- Q-033 Ethernet type for aggregator links. Default: a local experimental type until one is registered.

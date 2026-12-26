@@ -65,3 +65,5 @@ Q-030 Hub operating system and processor. Default: a Linux-class processor, with
 Q-031 In-wall mounting: chassis or slim wall plate first. Default: in-wall chassis. Part 06.
 
 Q-032 Battery chemistry. Default: lithium iron phosphate. Part 10.
+
+Q-033 Ethernet type for aggregator links. Default: a local experimental type until one is registered. Part 03.
