@@ -69,3 +69,5 @@ Q-032 Battery chemistry. Default: lithium iron phosphate. Part 10.
 Q-033 Ethernet type for aggregator links. Default: a local experimental type until one is registered. Part 03.
 
 Q-034 Default OSC ports. Default: 8000 UDP and 8001 TCP. Part 09.
+
+Q-035 Braille display protocols to support first. Default: USB HID braille and BRLTTY. Part 05.

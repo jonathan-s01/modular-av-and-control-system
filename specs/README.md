@@ -19,7 +19,7 @@ Status words: planned, outline, draft, detailed. An outline has the requirements
 - 03 Main controller and outputs. Status: detailed draft.
 - 03a Host protocol wire format. Status: detailed draft.
 - 04 Mapping and configuration. Status: detailed draft.
-- 05 Control surface displays and wireless. Status: outline.
+- 05 Control surface displays and wireless. Status: detailed draft.
 - 06 Module form factor and joining. Status: detailed draft, with power joining waiting on D-201.
 - 07 Module core board. Status: detailed draft.
 - 08 Network and timing. Status: detailed draft.
@@ -28,7 +28,7 @@ Status words: planned, outline, draft, detailed. An outline has the requirements
 - 11 Reliability. Status: detailed draft.
 - 12 Hubs and hub software. Status: detailed draft.
 - 13 Module catalogue, in groups. Status: outline.
-- 14 Smart cables. Status: outline.
+- 14 Smart cables. Status: detailed draft.
 
 ## Rules for writing here
 
