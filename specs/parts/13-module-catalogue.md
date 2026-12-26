@@ -38,7 +38,7 @@ Power-in, auxiliary power, outlet and battery modules (part 10); blank module (p
 
 - 13-R01 Name modules by function, never by printed label or look.
 - 13-R02 State channel counts in 1, 2, 4 and 8 channel versions where they exist.
-- 13-R03 State the highest sample rate and bit depth. The target sample rate and depth need a decision (D-202).
+- 13-R03 State the highest sample rate and bit depth. The minimum is 48 kHz and 24 bit (D-202, settled). Higher rates are tiers. Any 32-bit option is still open (D-206, Q-037).
 - 13-R04 State every status the LED can show and how software speaks each.
 - 13-R05 State the firmware class (microcontroller or Linux).
 - 13-R06 State which connector plates fit.

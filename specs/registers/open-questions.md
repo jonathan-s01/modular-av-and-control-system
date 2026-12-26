@@ -1,6 +1,6 @@
 # Open questions
 
-Smaller questions that do not stop the specs. Each has the default the specs assume. Answer any of them and it moves to the decision register.
+Smaller questions that do not stop the specs. Each has the default the specs assume. Answer any of them and it moves to the decision register. On 26 December 2026 Jonathan had not yet looked at these, so none of the defaults is accepted yet.
 
 Q-001 Control bus speed. Default: 1 megabit per second RS-485, 8 data bits, no parity, 1 stop bit. Part 01.
 
@@ -73,3 +73,9 @@ Q-034 Default OSC ports. Default: 8000 UDP and 8001 TCP. Part 09.
 Q-035 Braille display protocols to support first. Default: USB HID braille and BRLTTY. Part 05.
 
 Q-036 Large amplifier modules (over 300 W): built-in mains supply or several auxiliary modules. Default: built-in mains supply. Part 10.
+
+Q-037 Bit depth beyond 24 bit on the network. Default: 24 bit integer on the network (AES67 L24), 32-bit float inside the hub. See D-206. Part 08.
+
+Q-038 Check the DSCP values of 08-R53 against the published AES67 recommendation before they are fixed. Default: the values in 08-R53. Part 08.
+
+Q-039 Behaviour on switches without PTP support: default playout delay and the wording of the warning. Default: 4 ms playout delay and a plain-words warning. Part 08.

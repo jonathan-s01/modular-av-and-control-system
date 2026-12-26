@@ -36,16 +36,30 @@ D-102 Where CONCEPT.md lists variants, each spec picks one baseline and keeps th
 
 D-103 The existing Switchboard hardware protocol draft (sb-hardware) is the starting point for the control hardware protocol. Provisional. Reason: it already exists and passes its simulated tests.
 
+## Settled by Jonathan, 26 December 2026
+
+D-104 Control block connector. Settled: RJ45 with Ethernet cables, as CONCEPT.md says. The October design document's USB-C shaped connector is not used. Note: an RJ45 pin carries about 1.5 A, so one column connector is limited to 3 A. Affects part 01.
+
+D-202 Audio quality target. Settled for the minimum: 48 kHz and 24 bit for every module. Higher tiers (96 kHz and 192 kHz) stay as proposed. Whether 32 bit is used is still open, see D-206 and Q-037. Jonathan likes 32 bit because it avoids digital clipping and is open to alternatives. Affects parts 08 and 13.
+
+D-204 Native audio stream format. Accepted: AES67 compatible, on four requirements from Jonathan: (1) it is open; (2) it works with both the daisy chain and a star layout; (3) it works on regular network switches for small networks; (4) it handles all the timing of the daisy chain. Part 08 section "AES67 coverage" records what AES67 covers and what our design adds. Affects part 08.
+
 ## Waiting for Jonathan
 
 D-201 Shared power rail between side-by-side modules. Waiting, raised 25 December 2026. Gigabit Ethernet uses all eight RJ45 wires, so the bridge plug has none spare. Options to decide later: separate power contacts beside the RJ45, a PoE-only design, or a different connector for power. Jonathan will decide after the whole system has been analyzed. Affects parts 06, 08, 10.
 
 More waiting items are collected in registers/open-questions.md and in the question batch sent to Jonathan, and move here when answered.
 
-D-104 Control block connector. Waiting, raised 25 December 2026. CONCEPT.md says RJ45 with Ethernet cables. The October design document called USB-C shaped connectors the decided design. Specs follow CONCEPT.md (RJ45) until Jonathan says otherwise. Note from review: an RJ45 pin carries about 1.5 A, so a column is limited to 3 A. A USB-C shaped connector allows 5 A and more ground pins, but long cables then need care. Affects part 01.
 
-D-202 Audio quality target. Waiting. CONCEPT.md does not set a sample rate. The earlier design conversation asked for 192 kHz at 32 bit. Proposal: 48 kHz and 24 bit baseline for every module, 96 kHz and 192 kHz as higher tiers. Affects parts 08 and 13.
 
 D-203 Module power rail. See D-201. Option C (a hybrid) is the recommendation in part 10.
 
-D-204 Native audio stream format. Provisional. AES67 compatible, as recommended in the older design document. Affects part 08.
+D-205 Starter units that begin several columns. Waiting, raised 26 December 2026 by Jonathan. The 3 A limit is per column connector, so for a unit that starts several columns the limit is that unit's own supply input and its cooling. To be decided together with module power (D-201). Affects parts 01, 02, 10.
+
+## Proposals (put to Jonathan on 26 December 2026, not decided)
+
+These are recorded as proposals only. The specs do not assume them.
+
+D-206 Proposal: keep 24 bit on the network, use 32-bit float for all processing inside the hub, and offer 32-bit float streams between our own modules as an option, for example for inputs with gain-ranging converters. Plain AES67 does not carry 32-bit float, so such streams would be our own extension and must be labelled so. Related: D-202, Q-037. Affects parts 08 and 13.
+
+D-207 Proposal: raise the control column supply from 12 V to 24 V. At the 3 A connector limit this gives 72 W instead of 36 W. Related: D-104, D-205, Q-008. Affects parts 01, 02 and 10.

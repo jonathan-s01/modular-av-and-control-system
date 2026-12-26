@@ -95,4 +95,4 @@ Everything here works under every option for D-201 unless it says otherwise.
 
 ## Open items
 
-- D-201, Q-026, Q-027, Q-032 battery chemistry. Default LiFePO4.
+- D-201, D-205 (starter units that begin several columns: the limit is the unit's own supply input), D-207 (proposal: 24 V column supply), Q-026, Q-027, Q-032 battery chemistry. Default LiFePO4.
