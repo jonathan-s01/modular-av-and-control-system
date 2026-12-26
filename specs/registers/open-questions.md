@@ -63,3 +63,5 @@ Q-029 How several hubs share work and configuration. Default: one primary hub, o
 Q-030 Hub operating system and processor. Default: a Linux-class processor, with an Elk-style real-time kernel. Part 12.
 
 Q-031 In-wall mounting: chassis or slim wall plate first. Default: in-wall chassis. Part 06.
+
+Q-032 Battery chemistry. Default: lithium iron phosphate. Part 10.
