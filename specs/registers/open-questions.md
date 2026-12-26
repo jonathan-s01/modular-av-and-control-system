@@ -61,3 +61,5 @@ Q-028 Reliability targets, such as hours between failures. Default: none until p
 Q-029 How several hubs share work and configuration. Default: one primary hub, others as followers. Part 12.
 
 Q-030 Hub operating system and processor. Default: a Linux-class processor, with an Elk-style real-time kernel. Part 12.
+
+Q-031 In-wall mounting: chassis or slim wall plate first. Default: in-wall chassis. Part 06.
