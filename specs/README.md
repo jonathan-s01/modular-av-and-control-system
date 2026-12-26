@@ -16,18 +16,18 @@ Status words: planned, drafting, draft, needs decision.
 - 00 Conventions: planned reading rules, requirement wording, numbering, accessibility baseline. Status: draft.
 - 01 Control column bus: RS-485 polling, discovery cascade, connector, safety rule. Status: draft, with decisions waiting.
 - 02 Control blocks: carriers, inserts, buttons, touch-to-identify, catalogue. Status: draft.
-- 03 Main controller and outputs. Status: planned.
-- 04 Mapping and configuration. Status: planned.
-- 05 Control surface displays and wireless. Status: planned.
-- 06 Module form factor and joining. Status: planned.
-- 07 Module core board. Status: planned.
-- 08 Network and timing. Status: planned.
-- 09 Discovery and control protocols. Status: planned.
-- 10 Power. Status: planned.
-- 11 Reliability. Status: planned.
-- 12 Hubs and hub software. Status: planned.
-- 13 Module catalogue, in groups. Status: planned.
-- 14 Smart cables. Status: planned.
+- 03 Main controller and outputs. Status: draft.
+- 04 Mapping and configuration. Status: draft.
+- 05 Control surface displays and wireless. Status: draft.
+- 06 Module form factor and joining. Status: draft.
+- 07 Module core board. Status: draft.
+- 08 Network and timing. Status: draft.
+- 09 Discovery and control protocols. Status: draft.
+- 10 Power. Status: draft.
+- 11 Reliability. Status: draft.
+- 12 Hubs and hub software. Status: draft.
+- 13 Module catalogue, in groups. Status: draft.
+- 14 Smart cables. Status: draft.
 
 ## Rules for writing here
 

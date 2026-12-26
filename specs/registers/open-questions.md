@@ -49,3 +49,15 @@ Q-022 Core board connector between core and personality boards. Default: undecid
 Q-023 PTP accuracy target. Default: under 1 microsecond across 12 hops. Part 08.
 
 Q-024 Video intra-frame codec. Default: JPEG XS as the first candidate, an alternative is motion JPEG. Part 08.
+
+Q-025 Machine-readable list of OSC addresses and AES70 objects. Default: JSON, published in the repo. Part 09.
+
+Q-026 Which electrical safety certifications to target first for the outlet module. Default: those for Canada and the United States. Part 10.
+
+Q-027 Safe contact voltage limit. Default: at or below 60 V DC. Part 10.
+
+Q-028 Reliability targets, such as hours between failures. Default: none until prototypes exist. Part 11.
+
+Q-029 How several hubs share work and configuration. Default: one primary hub, others as followers. Part 12.
+
+Q-030 Hub operating system and processor. Default: a Linux-class processor, with an Elk-style real-time kernel. Part 12.

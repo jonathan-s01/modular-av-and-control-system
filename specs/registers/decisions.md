@@ -43,3 +43,9 @@ D-201 Shared power rail between side-by-side modules. Waiting, raised 25 Decembe
 More waiting items are collected in registers/open-questions.md and in the question batch sent to Jonathan, and move here when answered.
 
 D-104 Control block connector. Waiting, raised 25 December 2026. CONCEPT.md says RJ45 with Ethernet cables. The October design document called USB-C shaped connectors the decided design. Specs follow CONCEPT.md (RJ45) until Jonathan says otherwise. Affects part 01.
+
+D-202 Audio quality target. Waiting. CONCEPT.md does not set a sample rate. The earlier design conversation asked for 192 kHz at 32 bit. Proposal: 48 kHz and 24 bit baseline for every module, 96 kHz and 192 kHz as higher tiers. Affects parts 08 and 13.
+
+D-203 Module power rail. See D-201. Option C (a hybrid) is the recommendation in part 10.
+
+D-204 Native audio stream format. Provisional. AES67 compatible, as recommended in the older design document. Affects part 08.
