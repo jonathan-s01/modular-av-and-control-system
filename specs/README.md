@@ -12,7 +12,7 @@ This folder holds the detailed specifications for every part of the Open Modular
 
 ## The parts, in order
 
-Status words: planned, outline, draft, detailed. An outline has the requirements but not yet the numbers, interfaces and tests. A detailed part is ready to build from. On 26 December 2026 every part file now has a detailed section, except that the 57 module sheets in modules/ are still outlines, and the specs/tools folder holds the script that makes them. Every other part is an outline and is being deepened.
+Status words: planned, outline, draft, detailed. An outline has the requirements but not yet the numbers, interfaces and tests. A detailed part is ready to build from. On 26 December 2026 every part file has a detailed section. The 58 module sheets in modules/ are still outlines. The numbers in all parts are defaults to be confirmed by prototypes, and four decisions (D-201, D-104, D-202, D-204) are waiting for Jonathan.
 
 - 00 Conventions: planned reading rules, requirement wording, numbering, accessibility baseline. Status: draft.
 - 01 Control column bus: RS-485 polling, discovery cascade, connector, safety rule. Status: draft, with decisions waiting.
@@ -28,7 +28,7 @@ Status words: planned, outline, draft, detailed. An outline has the requirements
 - 10 Power. Status: detailed draft, with the rail waiting on D-201.
 - 11 Reliability. Status: detailed draft.
 - 12 Hubs and hub software. Status: detailed draft.
-- 13 Module catalogue, in groups. Status: detailed draft, with 57 module sheets in modules/ that are outlines.
+- 13 Module catalogue, in groups. Status: detailed draft, with 58 module sheets in modules/ that are outlines.
 - 14 Smart cables. Status: detailed draft.
 
 ## Rules for writing here
