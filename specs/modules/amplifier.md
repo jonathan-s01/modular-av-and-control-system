@@ -11,7 +11,7 @@ Status: outline, nothing built. Group: Audio outputs.
 
 ## Requirements specific to this module
 
-- MOD-amplifier-R01 Power levels up to about 1000 W per module. Powered from an auxiliary supply only (10-R22).
+- MOD-amplifier-R01 Power levels up to about 1000 W per module. Never powered from the chain rail (10-R22). Over about 300 W it needs its own mains supply or several auxiliary modules (10-R24, Q-036).
 - MOD-amplifier-R02 Monitors temperature, clipping, load and DC offset, and reports all by speech.
 - MOD-amplifier-R03 Protects against short circuit, over-temperature and DC. Muting at turn-on and turn-off shall be silent.
 
