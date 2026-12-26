@@ -1,6 +1,6 @@
 # 07 Module core board
 
-Status: draft. Open: Q-020 to Q-022.
+Status: detailed draft (the detailed section is at the end of this file). Open: Q-020 to Q-022.
 
 ## Requirements
 

@@ -1,6 +1,6 @@
 # 04 Mapping and configuration
 
-Status: draft. Depends on D-009.
+Status: detailed draft (the detailed section is at the end of this file). Depends on D-009.
 
 ## Purpose
 

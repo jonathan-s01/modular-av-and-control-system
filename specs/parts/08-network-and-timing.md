@@ -1,6 +1,6 @@
 # 08 Network and timing
 
-Status: draft. Depends on D-003, D-004. Open: Q-023, Q-024.
+Status: detailed draft (the detailed section is at the end of this file). Depends on D-003, D-004. Open: Q-023, Q-024.
 
 ## Requirements
 
@@ -43,9 +43,9 @@ Traffic
 
 - One audio channel at 48 kHz and 24 bit is 1.152 megabits per second. At 96 kHz it is 2.304. At 192 kHz and 32 bit it is 6.144.
 - With RTP, IP and Ethernet headers at 1 ms packets, add about 15 percent. A 64-channel 48 kHz stream set costs about 85 megabits per second.
-- A 1 Gigabit link therefore carries over 700 channels at 48 kHz and 24 bit, or about 130 at 192 kHz and 32 bit, before video. Video streams at 50 to 150 megabits per second each take most of the rest.
+- A 1 Gigabit link therefore carries over 700 channels at 48 kHz and 24 bit, or about 140 at 192 kHz and 32 bit, before video. Video streams at 50 to 150 megabits per second each take most of the rest.
 - 08-R40 The hub shall compute the planned load on every link from the routing table and refuse a route that would pass 80 percent of any link, with a spoken reason. It shall warn at 70 percent (08-R03).
-- 08-R41 The first link of a chain carries all chain traffic, so the hub shall count it twice for a ring that is open, and once on each side for a closed ring.
+- 08-R41 The first link of a chain carries all chain traffic, so the hub shall plan an open chain on its single first link. For a closed ring it shall also plan for the case where one link fails and all traffic uses one side.
 
 ## Packet and stream rules
 

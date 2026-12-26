@@ -1,6 +1,6 @@
 # 02 Control blocks
 
-Status: draft. Depends on D-001, D-006, D-008. Open: Q-011 to Q-016, and the grid size (Q-011).
+Status: detailed draft (the detailed section is at the end of this file). Depends on D-001, D-006, D-008. Open: Q-011 to Q-016, and the grid size (Q-011).
 
 ## Purpose
 
@@ -44,7 +44,7 @@ Touch
 - 02-R31 A touch shall send a touch event with the control's number. The host announces the function.
 - 02-R32 A touched motorised fader shall stop moving at once and release the motor.
 - 02-R33 Touch sensing shall detect a bare finger and a finger with a thin glove or skin dryness where practical. The false-touch rate and sensitivity limits are open (Q-012).
-- 02-R34 A touch shall be reported within 10 ms of contact at the poll rate in part 01.
+- 02-R34 A touch shall be reported within 40 ms of contact: the 20 ms debounce of 02-R71, plus the poll round of part 01. The motor stop of 02-R32 shall use the raw sensor signal, not the debounced one, and shall act within 5 ms.
 
 Controls
 
@@ -131,7 +131,7 @@ Everything above stays. This section adds numbers, interfaces and tests. Values 
 ## Power
 
 - 02-R90 A block shall draw no more than 150 mA at 12 V with all lights at default brightness and 400 mA with all lights and motors at maximum, except faders. A motorised fader block may draw up to 600 mA peak for no more than 200 ms.
-- 02-R91 A column of 16 default blocks shall therefore need under 3 A at 12 V. The aggregator shall be rated for 4 A.
+- 02-R91 A column of 16 default blocks shall therefore need under 3 A at 12 V. The aggregator shall be rated for 3 A, as part 01 states, so columns with motorised faders need the budget check of 01-R60.
 
 ## Interfaces
 

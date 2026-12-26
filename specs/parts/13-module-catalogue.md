@@ -1,6 +1,6 @@
 # 13 Module catalogue
 
-Status: draft in groups. Each module will get its own sheet under specs/modules/ with connectors, channels, quality tier, power draw, controls, firmware class and test list. Until then this file records what each group shall do.
+Status: detailed draft (the detailed section is at the end of this file). Each module will get its own sheet under specs/modules/ with connectors, channels, quality tier, power draw, controls, firmware class and test list. Until then this file records what each group shall do.
 
 ## Audio inputs
 

@@ -1,6 +1,6 @@
 # 01 Control column bus
 
-Status: draft. Values marked default come from registers/open-questions.md and may change. Depends on D-001, D-006, D-007, D-008. Does not depend on D-201.
+Status: detailed draft. Values marked default come from registers/open-questions.md and may change. Depends on D-001, D-006, D-007, D-008. Does not depend on D-201.
 
 ## Purpose
 
@@ -30,7 +30,7 @@ Polling
 - 01-R11 A poll reply shall carry: control changes since the last poll, touch states, and a one-byte health value.
 - 01-R12 A block that sends nothing for 3 polls in a row shall be marked stopped. The aggregator shall report it by its physical position, with the blocks on either side.
 - 01-R13 A block marked stopped shall be polled slowly (once per second) so it can rejoin on its own.
-- 01-R14 A reply shall never be longer than 64 bytes. Larger data (display text, firmware) shall use separate numbered messages.
+- 01-R14 A reply shall never be longer than 64 bytes, and in a normal poll round it shall be 24 bytes or fewer, request and reply together, so that 16 blocks complete a round in under 5 ms at 1 megabit per second (about 10 microseconds per byte plus 50 microseconds turnaround per block). Larger data (display text, firmware) shall use separate numbered messages sent in extra slots between rounds, never inside a round.
 
 Discovery cascade
 
@@ -48,7 +48,7 @@ Multi-width blocks
 Connector and wiring
 
 - 01-R40 Adjacent blocks shall be joined by RJ45 and a short bridge plug, or by an Ethernet cable.
-- 01-R41 The default pinout of the eight RJ45 wires is: pins 1 and 2 data pair (RS-485 A and B), pin 3 enable line, pin 6 ground, pins 4 and 5 positive supply, pins 7 and 8 reserved for the status line.
+- 01-R41 The default pinout of the eight RJ45 wires is: pins 1 and 2 data pair (RS-485 A and B), pin 3 enable line, pin 6 signal ground, pins 4 and 5 positive supply, and pins 7 and 8 supply return. Each pin is rated about 1.5 A, so a connector carries at most 3 A. No separate status line exists in this pinout.
 - 01-R42 The control pinout shall never be the same as a live Ethernet pinout. A block shall never apply voltage to a pin until 01-R50 is satisfied.
 
 Safety rule
@@ -60,7 +60,7 @@ Safety rule
 
 Power
 
-- 01-R60 A column shall be fed from the aggregator at a nominal 12 V. The voltage default needs a check against block draw (Q-008).
+- 01-R60 A column shall be fed from the aggregator at a nominal 12 V. The voltage default needs a check against block draw (Q-008). The first connector carries the current of the whole column, so a column shall not draw more than 3 A (about 20 default blocks at 150 mA, or 5 blocks with motors at full draw). The planner shall check the draw before a block is added. A column that needs more shall be fed from both ends or in the middle through a power insert block. The aggregator shall be rated for 3 A, not 4 A.
 - 01-R61 The aggregator shall report supply voltage and total current in the column. A block shall report if its own voltage falls below 9 V.
 - 01-R62 On overload, the aggregator shall switch off the column supply and report it plainly: the position of the first block that drew too much if it can tell.
 

@@ -1,6 +1,6 @@
 # 10 Power
 
-Status: draft with one decision waiting: D-201.
+Status: detailed draft, with one decision waiting: D-201.
 
 ## The open problem
 
@@ -40,7 +40,9 @@ Everything here works under every option for D-201 unless it says otherwise.
 
 - 10-R20 Power over Ethernet class: each module shall draw no more than 25 W at 802.3at (PoE+) power, and up to 60 W at 802.3bt (PoE++) for heavy modules. Typical audio I/O modules shall draw under 8 W.
 - 10-R21 Under option A or C, the shared low-voltage rail shall be 24 V DC nominal, up to 5 A (default), giving 120 W per segment. Higher draw needs an auxiliary power module (10-R02).
-- 10-R22 Amplifier modules shall take power only from an auxiliary supply, never from the chain rail. An amplifier module of 500 W needs a supply rated at least 700 W.
+- 10-R22 Amplifier modules shall never take power from the chain rail. An amplifier module needs a supply rated at about 1.4 times its output power (500 W output needs about 700 W).
+- 10-R24 The auxiliary power module of 10-R40 supplies up to 480 W, so it serves amplifier modules up to about 300 W output. Larger amplifier modules shall have their own mains supply built in, with the mains safety certification of 10-R63, or shall take several auxiliary modules. Which is the baseline is open (Q-036).
+- 10-R25 Contact ratings for the shared rail (06-R60), if option A or C is chosen: at least 5 A per contact pair at 24 V, with a temperature rise under 20 degrees C, and a test of 750 mating cycles.
 - 10-R23 Every module shall report input voltage, current and temperature to the hub once per second.
 
 ## Power-in module

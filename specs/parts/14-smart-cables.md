@@ -1,6 +1,6 @@
 # 14 Endpoint smart cables
 
-Status: draft.
+Status: detailed draft (the detailed section is at the end of this file).
 
 ## Requirements
 

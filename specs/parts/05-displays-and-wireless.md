@@ -1,6 +1,6 @@
 # 05 Control surface displays and wireless
 
-Status: draft.
+Status: detailed draft (the detailed section is at the end of this file).
 
 ## Requirements
 

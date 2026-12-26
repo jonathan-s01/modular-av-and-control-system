@@ -1,6 +1,6 @@
 # 03 Main controller and outputs
 
-Status: draft. Depends on D-005, D-103. Open: Q-009, Q-010, Q-016.
+Status: detailed draft (the detailed section is at the end of this file). Depends on D-005, D-103. Open: Q-009, Q-010, Q-016.
 
 ## Purpose
 
@@ -22,7 +22,7 @@ Protocol
 - 03-R04 Unknown message types shall be ignored, never treated as errors.
 - 03-R05 Messages shall include hello, pair, event, alive, feedback, identify and haptic, with the fields in the Switchboard draft until a numbered revision replaces them.
 - 03-R06 Every device shall pair before its events count. The host shows a 6-digit code, the device returns it and stores the token it gets. Hardware pairs as operator, never as admin, and an admin can revoke it.
-- 03-R07 A device shall send an alive message at least every 1 second. The host shall treat a device as stopped after 3 missed intervals (Q-010).
+- 03-R07 A device shall send an alive message at least every 1 second. The host shall treat a device as stopped after 3 missed intervals (Q-010). This is the host-level check. The bus-level check of 01-R12 (3 missed polls, about 15 ms) is separate and is done by the aggregator, which then reports the block fault to the host.
 - 03-R08 Added or removed blocks while connected shall send an updated descriptor, and the host shall move its banks and layers to match. Not built yet in Switchboard.
 
 Outputs

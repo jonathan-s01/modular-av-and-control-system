@@ -71,3 +71,5 @@ Q-033 Ethernet type for aggregator links. Default: a local experimental type unt
 Q-034 Default OSC ports. Default: 8000 UDP and 8001 TCP. Part 09.
 
 Q-035 Braille display protocols to support first. Default: USB HID braille and BRLTTY. Part 05.
+
+Q-036 Large amplifier modules (over 300 W): built-in mains supply or several auxiliary modules. Default: built-in mains supply. Part 10.

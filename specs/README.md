@@ -14,8 +14,8 @@ This folder holds the detailed specifications for every part of the Open Modular
 
 Status words: planned, outline, draft, detailed. An outline has the requirements but not yet the numbers, interfaces and tests. A detailed part is ready to build from. On 26 December 2026 every part file has a detailed section. The 58 module sheets in modules/ are still outlines. The numbers in all parts are defaults to be confirmed by prototypes, and four decisions (D-201, D-104, D-202, D-204) are waiting for Jonathan.
 
-- 00 Conventions: planned reading rules, requirement wording, numbering, accessibility baseline. Status: draft.
-- 01 Control column bus: RS-485 polling, discovery cascade, connector, safety rule. Status: draft, with decisions waiting.
+- 00 Conventions: reading rules, requirement wording, numbering, accessibility baseline. Status: draft.
+- 01 Control column bus: RS-485 polling, discovery cascade, connector, safety rule. Status: detailed draft, with D-104 waiting.
 - 02 Control blocks: carriers, inserts, buttons, touch-to-identify, catalogue. Status: detailed draft.
 - 03 Main controller and outputs. Status: detailed draft.
 - 03a Host protocol wire format. Status: detailed draft.

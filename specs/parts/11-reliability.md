@@ -1,6 +1,6 @@
 # 11 Reliability
 
-Status: draft.
+Status: detailed draft (the detailed section is at the end of this file).
 
 ## Requirements
 
@@ -43,7 +43,7 @@ Status: draft.
 ## Bypass relay version
 
 - 11-R40 The watchdog shall monitor the processor heartbeat (default 100 ms), the supply rails, and temperature. Any failure for 500 ms shall drop the relay to bypass.
-- 11-R41 The relay shall be of a latching or fail-closed type so that loss of power puts it in bypass.
+- 11-R41 The relay shall be fail-safe: de-energized, it connects the two ports (bypass). A latching relay does not do this on its own, because it keeps its state when power is lost, so a latching relay may be used only with a stored-energy circuit that drives it to bypass when power fails, and the sheet shall say how that was tested.
 - 11-R42 In bypass, the two external ports shall connect through a path that preserves Gigabit signals (relay and magnetics must be rated for Gigabit).
 - 11-R43 Bypass shall break power pass-through for the module. Downstream modules shall have their own power or the hub shall warn.
 - 11-R44 Gigabit links renegotiate when bypass switches, and traffic may stop for up to a few seconds. The hub shall report it and shall re-establish streams.

@@ -1,6 +1,6 @@
 # 09 Discovery and control protocols
 
-Status: draft. Depends on D-005. Open: Q-025.
+Status: detailed draft (the detailed section is at the end of this file). Depends on D-005. Open: Q-025.
 
 ## Requirements
 

@@ -1,13 +1,13 @@
 # 06 Module form factor and joining
 
-Status: draft. Depends on D-002. Blocked in part by D-201 (power rail).
+Status: detailed draft (the detailed section is at the end of this file). Depends on D-002. Blocked in part by D-201 (power rail).
 
 ## Requirements
 
 Size
 
 - 06-R01 A module shall be 44.45 mm high, about 200 mm deep and 37.3 mm wide. Twelve side by side shall fit a 19-inch rack.
-- 06-R02 Twelve modules total 447.6 mm. The rack opening is 450.85 mm, so the total tolerance for all gaps shall be under 3.25 mm. Each module width tolerance shall be within plus or minus 0.1 mm.
+- 06-R02 Twelve modules total 447.6 mm. The rack opening is 450.85 mm, so the total tolerance for all gaps shall be under 3.25 mm. Each finished module width shall lie between 37.20 and 37.30 mm (06-R30).
 - 06-R03 Modules may be whole multiples of the width or height, and deeper where parts need it.
 - 06-R04 Modules shall be metal plates joined by flush countersunk screws of standard sizes. Soldering shall be kept to a minimum so parts can be replaced.
 - 06-R05 Each module shall have an RGB status LED that also identifies it to software, and the identity shall also be spoken or written by software.
@@ -53,7 +53,7 @@ Values marked default may change with the prototype row test (D-201 affects powe
 ## RJ45 jack and bridge plug
 
 - 06-R40 The jack shall be a standard shielded RJ45 8P8C, rated for at least 750 insertions.
-- 06-R41 The bridge plug shall be male-to-male with shielded contacts, about 20 mm long between module faces when modules touch, and shaped as an alignment key (an H or D profile).
+- 06-R41 The bridge plug shall be male-to-male with shielded contacts, sitting inside both jacks with its length set by the jack depth (about 25 mm overall), and shaped as an alignment key (an H or D profile).
 - 06-R42 The plug shall be released by a recessed latch that can be pressed with a tool or a fingertip. It shall not unlatch by pulling on the modules.
 - 06-R43 The floating jack shall move at least 0.5 mm in each direction and shall return to centre. Flexible wiring shall survive 10,000 movements.
 - 06-R44 A standard Ethernet patch cable shall give the same electrical result as a bridge plug (06-R12). Both shall support 1 gigabit and 10 gigabit links over short lengths, tested to category 6A where the tier requires it.

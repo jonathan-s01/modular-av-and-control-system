@@ -1,6 +1,6 @@
 # 12 Hubs and hub software
 
-Status: draft. Open: Q-029, Q-030.
+Status: detailed draft (the detailed section is at the end of this file). Open: Q-029, Q-030.
 
 ## Requirements
 
@@ -24,7 +24,6 @@ Software
 - 12-R16 The hub shall send shell, Telnet and SSH commands to third-party equipment.
 - 12-R17 A Matter bridge and Home Assistant integration shall be offered.
 - 12-R18 Virtual sound card and camera drivers shall let computers use system audio and video as ordinary devices.
-- 12-R19 Software that carries media shall not claim to carry audio in Switchboard, which does not carry audio.
 
 ## Accessibility
 
