@@ -66,7 +66,7 @@ The wire format is in part 03a. This section covers the controller itself.
 
 - 03-R40 The main controller shall have an Ethernet port (1 Gigabit), one USB-C device port for a computer (MIDI and HID), one USB-A host port, and one or more RJ45 control ports for columns. Wall-box controllers shall have one USB-C and one Ethernet port, and no more than two column ports.
 - 03-R41 It shall have an RGB status light and a speaker or buzzer for startup, pairing and fault tones. Tones shall be paired with speech from the host so that the sound is never the only signal.
-- 03-R42 It shall run from 12 V from the column port supply, or from USB-C power, or from power over Ethernet at 802.3af.
+- 03-R42 It shall run from 24 V from the column port supply, or from USB-C power, or from power over Ethernet at 802.3af.
 - 03-R43 It shall have a recessed reset button that restores the last good configuration, and a second press held 10 seconds that restores factory settings. A spoken or visible prompt shall confirm before factory reset happens.
 - 03-R44 Firmware shall be signed. A bad update shall roll back.
 

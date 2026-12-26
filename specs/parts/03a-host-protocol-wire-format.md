@@ -48,7 +48,7 @@ Global control IDs are built from column number, block position and control ID. 
 
 - 03a-P01 The descriptor has no resolution or range. Add range and steps per control, so a fader reports its bit depth and a knob its detents.
 - 03a-P02 The descriptor has no block type code. Add a numeric type matching part 02 catalogue entries so the host can load defaults.
-- 03a-P03 The descriptor has no socket or insert report for carriers (02-R11). Add an inserts list per block.
+- 03a-P03 The descriptor has no slot or top report for bases (02-R105, 02-R106). Add a list of slots, each with its top type and its controls, per base.
 - 03a-P04 The control type list lacks joystick, trackball, touch strip, pad, display and braille cell. Add them as types, with axis counts.
 - 03a-P05 alive carries only a serial. Add health (one byte as in 01-R11), supply voltage and fault flags, so power faults reach the host.
 - 03a-P06 There is no message for blocks added or removed while connected (03-R08). Add descriptor_update with the same shape as the descriptor, sent whenever the order or set of blocks changes.

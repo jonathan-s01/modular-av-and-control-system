@@ -44,6 +44,14 @@ D-202 Audio quality target. Settled for the minimum: 48 kHz and 24 bit for every
 
 D-204 Native audio stream format. Accepted: AES67 compatible, on four requirements from Jonathan: (1) it is open; (2) it works with both the daisy chain and a star layout; (3) it works on regular network switches for small networks; (4) it handles all the timing of the daisy chain. Part 08 section "AES67 coverage" records what AES67 covers and what our design adds. Affects part 08.
 
+D-207 Control column supply voltage. Settled: 24 V, instead of 12 V. At the 3 A connector limit this gives 72 W per column instead of 36 W. The present pinout (two supply pins, two return pins) already gives 3 A. Using all eight wires as power-over-Ethernet does is not possible, because the bus needs four wires for data, enable and signal ground. Affects parts 01, 02, 03, 10.
+
+D-209 Channel display size. Settled: 8 lines of 16 characters. Affects part 02.
+
+D-210 Fader lengths. Settled: 60 mm and 100 mm of travel. Affects part 02.
+
+D-211 Base and top design. Direction stated by Jonathan on 26 December 2026: a smart base carries most of the logic, and its top area holds swappable tops (knob, buttons, screen, fader, scribble strip). One base may span many slots, at least up to 8 by 4. Reason: much less repeated logic. CONCEPT.md section 6.2 describes carriers up to 3 by 3 and fixed fader blocks, so it needs a matching update, which waits for Jonathan's go-ahead (AGENTS.md). Affects part 02, with effects on 01 and 03a.
+
 ## Waiting for Jonathan
 
 D-201 Shared power rail between side-by-side modules. Waiting, raised 25 December 2026. Gigabit Ethernet uses all eight RJ45 wires, so the bridge plug has none spare. Options to decide later: separate power contacts beside the RJ45, a PoE-only design, or a different connector for power. Jonathan will decide after the whole system has been analyzed. Affects parts 06, 08, 10.
@@ -60,6 +68,6 @@ D-205 Starter units that begin several columns. Waiting, raised 26 December 2026
 
 These are recorded as proposals only. The specs do not assume them.
 
-D-206 Proposal: keep 24 bit on the network, use 32-bit float for all processing inside the hub, and offer 32-bit float streams between our own modules as an option, for example for inputs with gain-ranging converters. Plain AES67 does not carry 32-bit float, so such streams would be our own extension and must be labelled so. Related: D-202, Q-037. Affects parts 08 and 13.
+D-206 Proposal (not answered yet): keep 24 bit on the network, use 32-bit float for all processing inside the hub, and offer 32-bit float streams between our own modules as an option, for example for inputs with gain-ranging converters. Plain AES67 does not carry 32-bit float, so such streams would be our own extension and must be labelled so. Related: D-202, Q-037. Affects parts 08 and 13.
 
-D-207 Proposal: raise the control column supply from 12 V to 24 V. At the 3 A connector limit this gives 72 W instead of 36 W. Related: D-104, D-205, Q-008. Affects parts 01, 02 and 10.
+D-208 Proposal: a slot (the pitch of the control grid) of 32 mm square, 36 mm as the fallback. Reasoning from the coordinator: 24 slots plus 4 is 896 mm, against 891 mm listed for the Midas M32. Part 02 uses the symbol P for the slot pitch and 32 mm as a working value only. Jonathan has not accepted 25.4 mm (1 inch) or any other value. See part 02, "Slot size check".

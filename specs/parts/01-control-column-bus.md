@@ -10,7 +10,7 @@ Defines how the blocks in one control column talk to the column controller, call
 
 - Block: one control unit on the column.
 - Aggregator: the controller at the start of a column. It owns the bus.
-- Column: up to 16 blocks in a line, in physical order.
+- Column: a line of bases (blocks) in physical order. One base is one bus address, however many slots and tops it has (02-R105). The most bases per column is set by addressing and power, not by a fixed 16 (Jonathan expects 16 to 20 per row).
 - Poll: a request from the aggregator to one block.
 - Enable line: a dedicated wire that tells a block it may take part.
 
@@ -43,7 +43,7 @@ Discovery cascade
 
 Multi-width blocks
 
-- 01-R30 A block more than one grid unit wide shall carry one control board and shall pass the neighbouring column's bus through behind it without connecting it.
+- 01-R30 A base more than one slot wide shall carry one control board and shall pass the neighbouring column's bus through behind it without connecting it.
 
 Connector and wiring
 
@@ -60,9 +60,10 @@ Safety rule
 
 Power
 
-- 01-R60 A column shall be fed from the aggregator at a nominal 12 V. The voltage default needs a check against block draw (Q-008). The first connector carries the current of the whole column, so a column shall not draw more than 3 A (about 20 default blocks at 150 mA, or 5 blocks with motors at full draw). The planner shall check the draw before a block is added. A column that needs more shall be fed from both ends or in the middle through a power insert block. The aggregator shall be rated for 3 A, not 4 A.
+- 01-R60 A column shall be fed from the aggregator at a nominal 24 V (D-207). The first connector carries the current of the whole column, so a column shall not draw more than 3 A, which is 72 W. The planner shall count the draw per top and per base (02-R120 to R124) and check it before anything is added. A column that needs more shall be fed from both ends or in the middle through a power insert block. The aggregator shall be rated for 3 A, not 4 A. The 3 A limit applies to each column connector alone: a unit that starts several columns is limited by its own supply input (D-205).
 - 01-R61 The aggregator shall report supply voltage and total current in the column. A block shall report if its own voltage falls below 9 V.
 - 01-R62 On overload, the aggregator shall switch off the column supply and report it plainly: the position of the first block that drew too much if it can tell.
+- 01-R63 Because the supply pins (4 and 5, with return 7 and 8) match the pins that passive 24 V power-over-Ethernet uses, every block and aggregator shall survive 57 V on any pin pair, indefinitely, without damage. It shall detect voltage arriving on its supply pins before it enables its own output, and shall report it plainly.
 
 Colour and indicators
 

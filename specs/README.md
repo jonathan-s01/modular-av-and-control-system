@@ -16,7 +16,7 @@ Status words: planned, outline, draft, detailed. An outline has the requirements
 
 - 00 Conventions: reading rules, requirement wording, numbering, accessibility baseline. Status: draft.
 - 01 Control column bus: RS-485 polling, discovery cascade, connector, safety rule. Status: detailed draft. D-104 settled (RJ45).
-- 02 Control blocks: carriers, inserts, buttons, touch-to-identify, catalogue. Status: detailed draft.
+- 02 Control blocks: bases and swappable tops (up to 8 by 4 slots), buttons, touch-to-identify, per-top power, catalogue. Status: detailed draft.
 - 03 Main controller and outputs. Status: detailed draft.
 - 03a Host protocol wire format. Status: detailed draft.
 - 04 Mapping and configuration. Status: detailed draft.
